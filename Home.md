@@ -4,14 +4,14 @@ Welcome to the AUTOSAR Tools & Utilities wiki!
 An opensource tool for generating ARXML files based on the system design. At first, the following features are planned to support.
 
 Generation of,
-# AUTOSAR Export
-# Master ARXML
-# System Extract
-# ECU Extract
+AUTOSAR Export
+Master ARXML
+System Extract
+ECU Extract
 
 Utilities like, 
-# ARXML to DBC 
-# Merging of ARMXL in different branches
+ARXML to DBC 
+Merging of ARMXL in different branches
 
 Python is the preferred tool to start with. Later to be ported to a plugin software for eclipse IDE.
 
